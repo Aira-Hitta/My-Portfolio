@@ -1,0 +1,303 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>AI RA — Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700;800&family=Quicksand:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="nav">
+    <a href="#home" class="logo">AI RA<span class="logo-heart"> ♡</span></a>
+    <button class="menu-toggle" aria-label="Toggle menu" aria-expanded="false">☰</button>
+    <nav class="nav-links" id="navLinks">
+      <a href="#home">Home</a>
+      <a href="#about">About</a>
+      <a href="#education">Education</a>
+      <a href="#projects">Projects</a>
+      <a href="#skills">Skills</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <main>
+    <section id="home" class="hero">
+      <div class="hero-decor hero-decor--a"></div>
+      <div class="hero-decor hero-decor--b"></div>
+      <div class="hero-decor hero-decor--c"></div>
+      <div class="hero-content reveal">
+        <p class="tag">✦ COMPUTER SCIENCE STUDENT ✦</p>
+        <h1>Hello, world!<br>I'm <span>AI RA.</span></h1>
+        <p class="intro">A CS student with a creative side — exploring technology, design, photography, and how code can make ideas come to life. ♡</p>
+        <div class="hero-buttons">
+          <a href="#projects" class="btn btn-primary">Explore my work ↗</a>
+          <a href="#about" class="btn btn-ghost">About me ✿</a>
+        </div>
+      </div>
+      <div class="hero-photo reveal">
+        <div class="photo-frame">
+          <img src="assets/profile.png" alt="AI RA portrait placeholder" onerror="this.style.display='none';this.nextElementSibling.style.display='flex';" />
+          <div class="placeholder">Add your photo<br>assets/profile.png</div>
+        </div>
+        <span class="sparkle s1">✦</span>
+        <span class="sparkle s2">♡</span>
+        <span class="sparkle s3">★</span>
+      </div>
+    </section>
+
+    <section id="about" class="section">
+      <div class="section-head reveal">
+        <h2>A little about me ✿</h2>
+        <p class="section-sub">Creative mind, curious coder, always learning.</p>
+      </div>
+      <div class="about-grid">
+        <div class="about-photo reveal">
+          <div class="about-stars" aria-hidden="true">
+            <span class="about-star">✧</span>
+            <span class="about-star">✦</span>
+            <span class="about-star">✧</span>
+            <span class="about-star">✦</span>
+          </div>
+          <div class="about-frame">
+            <div class="about-frame-back"></div>
+            <div class="about-frame-inner">
+              <img src="assets/about.jpeg" alt="About me" onerror="this.style.display='none';this.nextElementSibling.style.display='flex';" />
+              <div class="placeholder">assets/about.jpeg</div>
+            </div>
+          </div>
+        </div>
+        <div class="about-text reveal">
+          <p>I'm a Computer Science student with a creative side and an interest in technology, graphic design, photography, drawing, gaming, and video editing. I enjoy thinking of creative solutions to problems and exploring how technology can make things easier and more useful.</p>
+          <p>I'm currently developing my technical and design skills while exploring software testing, web design, and mobile app design.</p>
+          <div class="about-cards">
+            <div class="mini-card">✦ Interests<br><small>Design, photo, drawing, gaming, video editing</small></div>
+            <div class="mini-card">♡ Journey<br><small>CS studies + OJT exposure to QA</small></div>
+            <div class="mini-card">★ Goal<br><small>Attractive, useful, user-friendly digital experiences</small></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="education" class="section education-section">
+      <div class="section-head reveal">
+        <h2>My Education ✿</h2>
+        <p class="section-sub">A journey of learning, growth, and creativity.</p>
+      </div>
+      <div class="timeline">
+        <div class="timeline-item reveal">
+          <div class="timeline-dot timeline-dot--cs"><span>🎓</span></div>
+          <div class="timeline-content">
+            <span class="timeline-year">2022 – 2026</span>
+            <h3>BS Computer Science</h3>
+            <h4>Sorsogon State University – Bulan Campus</h4>
+            <p>Focused on computer science, programming, problem-solving, software development, and UI/UX design.</p>
+          </div>
+        </div>
+        <div class="timeline-item reveal">
+          <div class="timeline-dot"><span>📚</span></div>
+          <div class="timeline-content">
+            <span class="timeline-year">2021 – 2023</span>
+            <h3>Senior High School</h3>
+            <h4>Bulan National High School</h4>
+            <p>Completed Senior High School education.</p>
+          </div>
+        </div>
+        <div class="timeline-item reveal">
+          <div class="timeline-dot"><span>✏️</span></div>
+          <div class="timeline-content">
+            <span class="timeline-year">2017 – 2021</span>
+            <h3>Junior High School</h3>
+            <h4>Bulan National High School</h4>
+          </div>
+        </div>
+        <div class="timeline-item reveal">
+          <div class="timeline-dot"><span>🌸</span></div>
+          <div class="timeline-content">
+            <span class="timeline-year">2011 – 2017</span>
+            <h3>Elementary</h3>
+            <h4>Bulan North Central School – B</h4>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="projects" class="section">
+      <div class="section-head reveal">
+        <h2>Things I've worked on ✦</h2>
+        <p class="section-sub">Creative work and real experience — no invented projects.</p>
+      </div>
+      <div class="projects-grid">
+        <article class="project-card reveal" data-project="graphic-design">
+          <div class="project-img">
+            <img src="assets/project-ids1.png" alt="Custom ID designs" onerror="this.style.display='none';this.nextElementSibling.style.display='flex';" />
+            <div class="placeholder">assets/project-ids1.png</div>
+          </div>
+          <div class="project-body">
+            <span class="project-tag tag-blue">Graphic Design / Creative Work</span>
+            <h3>Custom ID Designs & Birthday Cards</h3>
+            <p>Creative design work involving custom IDs and birthday cards that I have made and sold.</p>
+            <p class="role"><strong>Role:</strong> Designer and seller</p>
+            <p class="tech"><strong>Tools:</strong> Canva</p>
+            <div class="project-links">
+              <button type="button" class="btn btn-sm view-work" data-project="graphic-design">View Work</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="project-card reveal" data-project="qa-testing">
+          <div class="project-img">
+            <img src="assets/qa-test-case-preview.png" alt="SorSU Scheduling System QA test case preview" onerror="this.style.display='none';this.nextElementSibling.style.display='flex';" />
+            <div class="placeholder">assets/qa-test-case-preview.png</div>
+          </div>
+          <div class="project-body">
+            <span class="project-tag tag-pink">Academic Project / Quality Assurance</span>
+            <h3>SorSU Scheduling System – QA Testing</h3>
+            <p>Prepared structured test case documentation for the SorSU Scheduling System, covering its functional features, validation, user access, and system behavior.</p>
+            <p class="role"><strong>Role:</strong> QA Tester / Test Case Documentation</p>
+            <p class="tech"><strong>Highlights:</strong> 68 documented test cases · 8 penetration testing scenarios</p>
+            <div class="project-links">
+              <button type="button" class="btn btn-sm view-work" data-project="qa-testing">View Experience</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="project-card reveal" data-project="ojt">
+          <div class="project-img">
+            <img src="assets/project-ojt.jpeg" alt="On-the-Job Training at Provincial Treasurer's Office" onerror="this.style.display='none';this.nextElementSibling.style.display='flex';" />
+            <div class="placeholder">assets/project-ojt.jpeg</div>
+          </div>
+          <div class="project-body">
+            <span class="project-tag tag-blue">Professional Experience</span>
+            <h3>On-the-Job Training (OJT)</h3>
+            <p>Completed On-the-Job Training at the Provincial Treasurer's Office (PTO), Capitol, Sorsogon, under the SOPRECCO assignment — gaining practical experience in office documentation and loan record-keeping.</p>
+            <p class="role"><strong>Organization:</strong> Provincial Treasurer's Office (PTO)</p>
+            <p class="tech"><strong>Assignment:</strong> SOPRECCO · <strong>Recognition:</strong> Certificate of Completion</p>
+            <div class="project-links">
+              <button type="button" class="btn btn-sm view-work" data-project="ojt">View Experience</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="project-card reveal" data-project="redcross">
+          <div class="project-img">
+            <img src="assets/project-redcross.jpeg" alt="Red Cross Involvement" onerror="this.style.display='none';this.nextElementSibling.style.display='flex';" />
+            <div class="placeholder">assets/project-redcross.jpeg</div>
+          </div>
+          <div class="project-body">
+            <span class="project-tag tag-pink">Volunteer / Community</span>
+            <h3>Red Cross Involvement</h3>
+            <p>Participated in a three-day, two-night Red Cross training program, gaining experience through training sessions and activities related to community involvement and humanitarian preparedness.</p>
+            <p class="role"><strong>Organization:</strong> Philippine Red Cross</p>
+            <p class="role"><strong>Role:</strong> Training Participant</p>
+            <p class="tech"><strong>Type:</strong> Community Training</p>
+            <p class="tech"><strong>Date:</strong> October 25–27, 2025</p>
+            <p class="tech"><strong>Duration:</strong> 3 Days and 2 Nights</p>
+            <div class="project-links">
+              <button type="button" class="btn btn-sm view-work" data-project="redcross">View Project</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="project-card reveal" data-project="memoir">
+          <div class="project-img">
+            <img src="assets/memoir-dashboard.png.png" alt="MEMOIR Dashboard" onerror="this.style.display='none';this.nextElementSibling.style.display='flex';" />
+            <div class="placeholder">assets/memoir-dashboard.png.png</div>
+          </div>
+          <div class="project-body">
+            <span class="project-tag tag-blue">UI/UX Design Prototype</span>
+            <h3>MEMOIR – Your Memories, Preserved</h3>
+            <p>A digital legacy platform for preserving personal memories, stories, and life reflections with controlled access for loved ones.</p>
+            <p class="role"><strong>Role:</strong> UI/UX Designer</p>
+            <p class="tech"><strong>Tools:</strong> Figma (AI-assisted design)</p>
+            <div class="project-links">
+              <button type="button" class="btn btn-sm view-work" data-project="memoir">View Project</button>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section id="skills" class="section">
+      <div class="section-head reveal">
+        <h2>Skills & learning ✿</h2>
+        <p class="section-sub">Honest about what I know and what I'm still learning.</p>
+      </div>
+      <div class="skills-grid">
+        <div class="skill-box reveal">
+          <h3>✦ I have experience with</h3>
+          <ul>
+            <li>Software quality assurance (QA) testing</li>
+            <li>Custom ID & birthday card design</li>
+            <li>Graphic design & visual creativity</li>
+            <li>Photography, drawing, video editing (interests)</li>
+            <li>Testing documentation & test cases</li>
+            <li>Teamwork & professional communication</li>
+          </ul>
+        </div>
+        <div class="skill-box reveal">
+          <h3>♡ Currently learning</h3>
+          <ul>
+            <li>HTML & CSS</li>
+            <li>Programming fundamentals</li>
+            <li>Web design</li>
+            <li>Mobile app design</li>
+            <li>Software testing best practices</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact" class="section contact">
+      <div class="section-head reveal">
+        <h2>Let's connect! ♡</h2>
+        <p class="section-sub">Thanks for visiting my little corner of the internet.</p>
+      </div>
+      <div class="contact-box reveal">
+        <a href="mailto:airahitta02@gmail.com" class="contact-btn">✉ Email me</a>
+        <a href="https://github.com/Aira-Hitta" target="_blank" rel="noopener" class="contact-btn">GitHub</a>
+        <a href="https://www.facebook.com/airajoy.hitta/" target="_blank" rel="noopener" class="contact-btn">Facebook</a>
+        <a href="https://www.linkedin.com/in/ai-ra-19a54b445/" target="_blank" rel="noopener" class="contact-btn">LinkedIn</a>
+      </div>
+      <p class="contact-note">Thanks for connecting!</p>
+    </section>
+  </main>
+
+  <div class="gallery" id="gallery" aria-hidden="true">
+    <div class="gallery-progress"><div class="gallery-progress-bar" id="galleryProgressBar"></div></div>
+    <button class="gallery-close" id="galleryClose" aria-label="Close gallery">×</button>
+    <button class="gallery-scroll-down" id="galleryScrollDown" aria-label="Scroll down">↓</button>
+    <div class="gallery-content" id="galleryContent"></div>
+    <button class="gallery-scroll-top" id="galleryScrollTop" aria-label="Scroll to top">↑</button>
+  </div>
+
+  <div class="project-detail" id="projectDetail" aria-hidden="true">
+    <div class="project-detail-overlay"></div>
+    <div class="project-detail-content">
+      <button class="project-detail-close" id="projectDetailClose" aria-label="Close project detail">×</button>
+      <div class="project-detail-inner" id="projectDetailInner"></div>
+    </div>
+  </div>
+
+  <footer>
+    <p>Made with ♡ and a little bit of code. ✦</p>
+    <p class="footer-sub">© AI RA — Portfolio</p>
+  </footer>
+
+  <div class="music-player" id="musicPlayer">
+    <button class="music-btn" id="musicToggle" aria-label="Play background music">
+      <span class="music-icon" id="musicIcon">♫</span>
+    </button>
+    <div class="music-controls">
+      <span class="music-label">music ♡</span>
+      <input type="range" class="music-volume" id="musicVolume" min="0" max="100" value="50" aria-label="Volume" />
+      <button class="music-btn music-mute" id="musicMute" aria-label="Mute">🔊</button>
+    </div>
+    <audio id="bgMusic" src="assets/portfolio-music.mp3" loop preload="none"></audio>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
